@@ -42,69 +42,75 @@ Each problem folder contains the submitted solution and problem statement. [`sta
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/PIGJET/leet/tree/main/0026-remove-duplicates-from-sorted-array) |
 | [0049-group-anagrams](https://github.com/PIGJET/leet/tree/master/0049-group-anagrams) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PIGJET/leet/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/PIGJET/leet/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PIGJET/leet/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/PIGJET/leet/tree/main/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/PIGJET/leet/tree/master/0347-top-k-frequent-elements) |
 | [0977-squares-of-a-sorted-array](https://github.com/PIGJET/leet/tree/main/0977-squares-of-a-sorted-array) |
 ## Two Pointers
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/PIGJET/leet/tree/main/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/PIGJET/leet/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PIGJET/leet/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/PIGJET/leet/tree/main/0977-squares-of-a-sorted-array) |
 ## Sorting
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0049-group-anagrams](https://github.com/PIGJET/leet/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/PIGJET/leet/tree/main/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/PIGJET/leet/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/PIGJET/leet/tree/master/0347-top-k-frequent-elements) |
 | [0977-squares-of-a-sorted-array](https://github.com/PIGJET/leet/tree/main/0977-squares-of-a-sorted-array) |
 ## Hash Table
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0049-group-anagrams](https://github.com/PIGJET/leet/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/PIGJET/leet/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0217-contains-duplicate](https://github.com/PIGJET/leet/tree/main/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/PIGJET/leet/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/PIGJET/leet/tree/master/0347-top-k-frequent-elements) |
 ## String
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0049-group-anagrams](https://github.com/PIGJET/leet/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/PIGJET/leet/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/PIGJET/leet/tree/master/0242-valid-anagram) |
 ## Divide and Conquer
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/PIGJET/leet/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/PIGJET/leet/tree/master/0347-top-k-frequent-elements) |
 ## Bucket Sort
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/PIGJET/leet/tree/master/0347-top-k-frequent-elements) |
 ## Counting
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/PIGJET/leet/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/PIGJET/leet/tree/master/0347-top-k-frequent-elements) |
 ## Binary Search
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PIGJET/leet/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Dynamic Programming
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PIGJET/leet/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/PIGJET/leet/tree/main/0128-longest-consecutive-sequence/) | Medium |
 <!---LeetCode Topics End-->
